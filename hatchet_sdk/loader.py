@@ -146,10 +146,10 @@ class ConfigLoader:
         worker_healthcheck_enabled = (
             str(
                 get_config_value(
-                    "worker_healthcheck_port",
+                    "worker_healthcheck_enabled",
                     "HATCHET_CLIENT_WORKER_HEALTHCHECK_ENABLED",
                 )
-            )
+            ).lower()
             == "True"
         )
 
